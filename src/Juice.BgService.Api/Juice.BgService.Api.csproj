@@ -8,6 +8,7 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <FrameworkReference Include="Microsoft.AspNetCore.App" />
         <PackageReference Include="Juice.AspNetCore" Version="$(JuiceVersion)"/>
         <!-- Juice.AspNetCore brings SwaggerGen (via Swashbuckle.AspNetCore.Newtonsoft) but no longer the UI -->
         <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="$(SwashbuckleVersion)" />

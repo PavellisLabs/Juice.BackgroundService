@@ -1,6 +1,6 @@
 ﻿using Juice.Extensions.Swagger;
 using Microsoft.Extensions.DependencyInjection;
-#if NET6_0
+#if !NET10_0_OR_GREATER
 using Microsoft.OpenApi.Models;
 #else
 using Microsoft.OpenApi;

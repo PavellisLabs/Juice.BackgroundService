@@ -47,7 +47,7 @@
     <EFVersion>9.0.*</EFVersion>
     <NpgsqlVersion>9.0.*</NpgsqlVersion>
     <MvcTesting>$(MicrosoftExtensionsVersion)</MvcTesting>
-    <SwashbuckleVersion>10.*</SwashbuckleVersion>
+    <SwashbuckleVersion>9.*</SwashbuckleVersion>
   </PropertyGroup>
 
   <PropertyGroup Label="Versioning" Condition="'$(TargetFramework)' == 'net8.0'">
@@ -55,13 +55,14 @@
     <EFVersion>8.0.*</EFVersion>
     <NpgsqlVersion>8.0.*</NpgsqlVersion>
     <MvcTesting>$(MicrosoftExtensionsVersion)</MvcTesting>
-    <SwashbuckleVersion>10.*</SwashbuckleVersion>
+    <SwashbuckleVersion>8.*</SwashbuckleVersion>
   </PropertyGroup>
 
   <PropertyGroup Label="Versioning" Condition="'$(TargetFramework)' == 'net6.0'">
     <MicrosoftExtensionsVersion>8.0.*</MicrosoftExtensionsVersion>
     <EFVersion>7.0.*</EFVersion>
     <NpgsqlVersion>7.0.*</NpgsqlVersion>
+    <SwashbuckleVersion>6.9.*</SwashbuckleVersion>
     <FinbuckleVersion>8.1.*</FinbuckleVersion>
     <MvcTesting>6.0.*</MvcTesting>
   </PropertyGroup>
